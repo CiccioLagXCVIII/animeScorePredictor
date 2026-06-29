@@ -1,0 +1,119 @@
+{'mal_id': 7193, 'opening': [], 'ending': ['"We Say Hello" by manami']}
+{'mal_id': 35503, 'opening': ['"Hoshi no Dialogue (星のダイアローグ)" by Starlight Kukugumi (スタァライト九九組) (eps 2-11)'], 'ending': ['1: "Hoshi no Dialogue (星のダイアローグ)" by Starlight Kukugumi (スタァライト九九組) (eps 1, 12)', '2: "Fly Me to the Star" by Hikari Kagura (Suzuko Mimori) (eps 3)', '3: "Fly Me to the Star" by Karen Aijou, Kagura Hikari (Momoyo Koyama, Suzuko Mimori) (eps 4)', '4: "Fly Me to the Star" by Mahiru Tsuyuzaki (Haruki Iwata) (eps 5)', '5: "Fly Me to the Star" by Futaba Isurugi, Kaoruko Hanayagi (Teru Ikuta, Ayasa Itou) (eps 6)', '6: "Fly Me to the Star (instrumental version)" (eps 7)', '7: "Fly Me to the Star" by Karen Aijou (Momoyo Koyama) (eps 8)', '8: "Fly Me to the Star" by Junna Hoshimi, Nana Daiba (Hinata Satou, Moeka Koizumi) (eps 9)', '9: "Fly Me to the Star" by Maya Tendou, Claudine Saijou (Maho Tomita, Aina Aiba) (eps 10)', '10: "Fly Me to the Star" by Maya Tendou, Junna Hoshimi, Mahiru Tsuyuzaki, Nana Daiba, Saijou Claudine, Futaba Isurugi, Kaoruko Hanayagi (Maho Tomita, Hinata Satou, Haruki Iwata, Moeka Koizumi, Aina Aiba, Teru Ikuta, Ayasa Itou) (eps 11)']}
+{'mal_id': 546, 'opening': ['"Feel on the Wind" by Hiroko Kasahara'], 'ending': []}
+{'mal_id': 11421, 'opening': ['"Kirakira Kagayaku Taiyo" by Fuyumi Shiraishi'], 'ending': []}
+{'mal_id': 22831, 'opening': ['"Dosukoi Jinsei (ドスコイ人生)" by Ken Matsuhara (松原健)'], 'ending': []}
+{'mal_id': 17211, 'opening': ['"Ikinari Want You! (いきなりWant you!)" by Pink Crows (ピンククロウズ)'], 'ending': []}
+{'mal_id': 3073, 'opening': ['"[A&R: Niigaki Risa ft. Mitsui Aika (Morning Musume), Okai Chisato (°C-ute), Nakajima Saki (°C-ute)]"', '1: "Koko ni Iruzee!" by Nozomi Tsuji', '2: "Meguru Koi no Kisetsu" by ℃-ute', '3: "Shouri no BIG WAVE" by Athena & Robikerottsu', '4: "Seishun! LOVE Lunch" by Athena & Robikerottsu'], 'ending': []}
+{'mal_id': 36993, 'opening': ['"AI Football Evolution (超智能足球)" by THE SUPERVC'], 'ending': []}
+{'mal_id': 31631, 'opening': ['1: "Panorama (パノラマ)" by Kanjani∞ (関ジャニ∞) (eps 1-48)', '2: "Bokura Kyou mo Ikiteiru (僕ら今日も生きている)" by Johnny\'s West (eps 49-75)'], 'ending': []}
+{'mal_id': 2885, 'opening': ['1: "Shonen no Hane" by Saru Ganseki (eps 1-12)', '2: "You\'re Mine" by NONKEYS (eps 13-23)'], 'ending': ['"O.K! O.K." by Mie Kuribayashi']}
+{'mal_id': 18205, 'opening': [], 'ending': ['"Kokoro Odoro! ~co color, oh draw~ (ココロ踊ろ! 〜co color,oh draw〜)" by ellie']}
+{'mal_id': 23351, 'opening': ['"Nekome Kozou (猫目小僧)" by Columbia Yurikago Kai, Horie Mitsuko'], 'ending': []}
+{'mal_id': 29846, 'opening': ['"Neko Boogie (ネコブギー)" by Shokotan Haruomi, Haruomi Hosono, and Shouko Nakagawa'], 'ending': []}
+{'mal_id': 1243, 'opening': [], 'ending': ['1: "言葉 (Kotoba)" by Under Graph', '2: "Nemutte Ita Kimochi, Nemutte Ita Kokoro" by Aya Kamiki']}
+{'mal_id': 2929, 'opening': [], 'ending': ['"BOAT HOUSE" by the pillows']}
+{'mal_id': 10774, 'opening': ['"Boom Boom America" by Douglas Meakin'], 'ending': []}
+{'mal_id': 5129, 'opening': ['"Change the Future" by B\'z'], 'ending': []}
+{'mal_id': 15905, 'opening': ['"Moonlight" by Anson Hu'], 'ending': []}
+{'mal_id': 1156, 'opening': [], 'ending': ['"Lunatic Trance" by An Evant']}
+{'mal_id': 7405, 'opening': [], 'ending': ['"Kumori nochi hare Watanabe-kun" by Cotton']}
+{'mal_id': 635, 'opening': [], 'ending': ['"Forever" by 0930']}
+{'mal_id': 10526, 'opening': ['"Tamashii Shoukan! (魂 召喚!)" by Rey'], 'ending': []}
+{'mal_id': 18941, 'opening': [], 'ending': ['"Tomodachi no Wow! (トモダチのわお!)" by PUFFY']}
+{'mal_id': 3776, 'opening': ['1: "Ultra Men Go (ウルトラメンゴ)" by Pika-Pika (eps 1-24)', '2: "Nakama-tte Ii jan! (仲間っていいじゃん)" by EE JUNP featuring Sonin (eps 25-50)'], 'ending': []}
+{'mal_id': 31018, 'opening': ['"Sekimatsu School Wars (世紀末スクールウォーズ)" by ARSMAGNA'], 'ending': []}
+{'mal_id': 22955, 'opening': [], 'ending': ['"Sasayaki wa Crescendo (囁きは“Crescendo”)" by Yui Makino']}
+{'mal_id': 10528, 'opening': ['1: "Yuuki no Chikara (勇気のチカラ)" by everset (eps 1-26)', '2: "My Only Dream" by Honey L Days (eps 27-50)'], 'ending': []}
+{'mal_id': 11835, 'opening': ['"Moonlight" by Anson Hu'], 'ending': []}
+{'mal_id': 19985, 'opening': ['"Uchuujin Pipi (宇宙人ピピ)" by Nakamura Meiko'], 'ending': []}
+{'mal_id': 12321, 'opening': [], 'ending': ['"Thermae Roman (テルマエ・ロマン)" by Chatmonchy']}
+{'mal_id': 30232, 'opening': ['"GO-GO Tamagotchi! (GO-GO たまごっち！)" by Yuria Nara (ならゆりあ)'], 'ending': []}
+{'mal_id': 4443, 'opening': ['"Yume ga Kanau Toki (夢が叶うとき)" by Nao'], 'ending': []}
+{'mal_id': 32596, 'opening': [], 'ending': ['1: "Mugen the World (ムゲン・ザ・ワールド)" by Suzie Rosso (スージー・ロッソ) (eps 1-18)', '2: "Ore wa Itsuka Hana ni Naru (オレはいつか花になる)" by Suzie Rosso (スージー・ロッソ) (eps 19-37)', '3: "Donzoko kara no Katsudon (どん底からのカツ丼)" by Manami Terada (寺田真奈美) (eps 38-50)']}
+{'mal_id': 10014, 'opening': [], 'ending': ['1: "Toukyou Gorin Ondo (東京五輪音頭)" by Haruo Minami (eps 1,13)', '2: "Utsukushii Juudai (美しい十代)" by Akira Mita (eps 2)', '3: "Nagaiki Chonpa (Funabashi Health Center) (長生きチョンパ (船橋ヘルスセンター))" by Toshie Kusunoki (eps 3)', '4: "Boku wa Nai Chicchi (僕は泣いちっち)" by Hiroshi Moriya (eps 4)', '5: "Aa Ueno Eki (あゝ上野駅)" by Hachirou Izawa (eps 5)', '6: "Hondara Koushinkyoku (ホンダラ行進曲)" by Hajime Hana & Crazy Cats (eps 6)', '7: "Koi no Vacance (恋のバカンス)" by The Peanuts (eps 7)', '8: "VACATION" by Mieko Hirota (eps 8)', '9: "Sudara Bushi (スーダラ節)" by Hitoshi Ueki (eps 9)', '10: "Furimukanaide (ふりむかないで)" by The Peanuts (eps 10)', '11: "Yoake no Uta (夜明けのうた)" by Youko Kishi (eps 11)', '12: "Nanimo Iwanaide (何も云わないで)" by Mari Sono (eps 12)']}
+{'mal_id': 9106, 'opening': ['"LOOKIN\' FOR THE RAINBOW" by HUMMING BIRD'], 'ending': ['"Beyond That River" by Masaaki Endoh']}
+{'mal_id': 37601, 'opening': ['"Tenshi yo Kokyou wo Kike (天使よ故郷を聞け)" by May\'n'], 'ending': ['"Akaku, Zetsubou no Hana (紅く、絶望の花。)" by JUNNA']}
+{'mal_id': 22735, 'opening': ['"Oreca Omaega Genkai Battle!! (オレカ オマエカ 限界バトル!!)" by Akira Kushida'], 'ending': []}
+{'mal_id': 12243, 'opening': ['"Game Center Arashi (ゲームセンターあらし)" by Ichirou Mizuki'], 'ending': ['"Oira Nettai Teikiatsu! (おいら熱帯低気圧!; I\'m a tropical cyclone!)" by Satomi Majima']}
+{'mal_id': 9371, 'opening': ['"Toki Kake no Puzzle (解きかけのパズル)" by Shiho Nanba'], 'ending': []}
+{'mal_id': 2930, 'opening': [], 'ending': ['"Hamax Ondo (ハマックス音頭)" by KAZCO']}
+{'mal_id': 36552, 'opening': ['1: "Pika☆Chin Time (ピカ☆ちんタイム)" by Hajime Akira to Tsukumo-chan (Ichirou Itou & Shion Miyawaki) (はじめあきらとつくもちゃん（伊藤一朗と宮脇詩音）) (eps 1-65)', '2: "bring back" by lol (eps 66-115)'], 'ending': ['1: "Pika☆Chin Time (ピカ☆ちんタイム)" by Hajime Akira to Tsukumo-chan (Ichirou Itou & Shion Miyawaki) (はじめあきらとつくもちゃん（伊藤一朗と宮脇詩音）) (eps 1-13, 66-115)', '2: "Dracaena (ドラセナ)" by Ai Otsuka (eps 14-65)']}
+{'mal_id': 13551, 'opening': [], 'ending': ['1: "Love: Itsumademo Eonje Kkajina (Love~いつまでもオンジェ・カジナ~)" by S.E.S.', '2: "Lovin\' You" by S.E.S.', '3: "Mado no Soto wa Monochrome (窓の外はモノクローム)" by Zard', '4: "Mafuyu no Hanabi (マフユノハナビ)" by Satoko Ishimine', '5: "My Gift Is You" by Wendy Moten, Peabo Bryson', '6: "Tokyo (東京)" by Ruka Ooba', '7: "True Story, But..." by OSTY']}
+{'mal_id': 5997, 'opening': ['"Sabu to Ichi Torimono Hikae (佐武と市捕物控)" by Noboru Sakanashi (坂梨昇)'], 'ending': []}
+{'mal_id': 33240, 'opening': ['"Nee" by Perfume'], 'ending': []}
+{'mal_id': 22893, 'opening': ['"Mon Cheri CoCo (モンシェリーCoCo)" by Mayuko Nakajima (中島まゆ子)'], 'ending': []}
+{'mal_id': 37569, 'opening': ['"Sirius (シリウス)" by Kishida Kyoudan & The Akeboshi Rockets (eps 2-6, 8-11)'], 'ending': ['1: "Sirius (シリウス)" by Kishida Kyoudan & The Akeboshi Rockets (eps 1,12)', '2: "Hoshie (星絵)" by sajou no hana (eps 2-11)']}
+{'mal_id': 3624, 'opening': ['"Hymne à la vie" by Sandra Kim'], 'ending': []}
+{'mal_id': 5883, 'opening': [], 'ending': ['"Generation" by J Soul Brothers']}
+{'mal_id': 3493, 'opening': ['"Kizuna Wave" by Misato Fukuen'], 'ending': []}
+{'mal_id': 4591, 'opening': ['"Akane-iro no Omoi (茜色の想い)" by Juliana Schano'], 'ending': []}
+{'mal_id': 5292, 'opening': ['1: "21sseiki Shounen (21st Century Boy) (21世紀少年[21st century boy])" by Hiroyuki Takami (eps 1-14)', '2: "Getter Robo Gou (ゲッターロボ號)" by Ichirou Mizuki (eps 15-50)'], 'ending': ['1: "Grievous Rain" by Hiroyuki Takami', '2: "Tomodachi ni Naritai (友だちになりたい)" by Ichirou Mizuki']}
+{'mal_id': 9061, 'opening': ['"Come On! Hepoi" by Takeshi Kusao, Aya Hisakawa & Yuuki Masuda'], 'ending': ['"Dynamite Cat (ダイナマイトCAT)" by Aya Hisakawa']}
+{'mal_id': 1685, 'opening': ['"Yume ga Kanau Toki (夢が叶うとき)" by Nao'], 'ending': []}
+{'mal_id': 337, 'opening': ['"Say Over" by Rie Tanaka & Tsugumi Higasayama'], 'ending': ['"Love Angel" by A-my with MION']}
+{'mal_id': 27519, 'opening': ['"Nari Yuki Datte All Right www (なりゆきだってオーライwww)" by Nari Hero 3-shimai (Mutsumi Tamura, Yuiko Tatsumi, Maaya Uchida)'], 'ending': ['"Nijiiro Philosophy (にじいろフィロソフィー)" by Niji no Conquistador (虹のコンキスタドール)']}
+{'mal_id': 22733, 'opening': ['"Dragon Collection ~ Yuuki no Tsubasa~ (ドラゴンコレクション～勇気のツバサ～)" by Nagareda Project (流田Project)'], 'ending': []}
+{'mal_id': 3877, 'opening': ['"Annie Laurie (アニーローリー)" by Coral Echo (コーラル・エコー)'], 'ending': []}
+{'mal_id': 2624, 'opening': ['"When I Met You (君に逢えたから)" by MANA'], 'ending': ['"Little Wing" by MANA']}
+{'mal_id': 2747, 'opening': ['"Tetsuwan Atom (鉄腕アトム)" by Kamitakada Shounen Gasshoudan (上高田少年合唱団)'], 'ending': []}
+{'mal_id': 3075, 'opening': ['"A Large Adventure of a Tondera House" by Fusako Fujimoto'], 'ending': []}
+{'mal_id': 34449, 'opening': [], 'ending': ['"SunSunSunrise" by 9nine']}
+{'mal_id': 5688, 'opening': ['"Gegege no Kitarou (ゲゲゲの鬼太郎)" by Kazuo Kumakura'], 'ending': ['"Karan-koron no Uta (カランコロンの歌)" by Midori Katou']}
+{'mal_id': 2383, 'opening': ['Original music was composed by Robbi Finkel, with featured lyrics written by Robert Olivier, sung by jazz vocalist Coral Egan. A full length version of the song was recorded but never released to the public.'], 'ending': ['"As the Rain Falls on the Mountains" by Coral Egan (eps 1-13)']}
+{'mal_id': 5821, 'opening': ['"Zenmai Zamurainota" by CHAKA'], 'ending': []}
+{'mal_id': 16027, 'opening': ['"Olympus Guardian Opening" by G.O.D.'], 'ending': []}
+{'mal_id': 3875, 'opening': ['"Mahoutsukai Sally" by Hiroko Asakawa'], 'ending': ['1: "Fushigi na Sally (不思議なサリー)" by Hiroko Asakawa (eps 01-45)', '2: "Little Princess (リトル プリンセス)" by Hiroko Asakawa (eps 46-88)']}
+{'mal_id': 10444, 'opening': ['"New World" by Twill'], 'ending': []}
+{'mal_id': 10527, 'opening': ['"Kokoro Cross! (心 クロス!)" by lovebites'], 'ending': []}
+{'mal_id': 20075, 'opening': ['1: "Bai YaiYai: Obocchama-kun no Theme (ぶぁいYaiYai~おぼっちゃまくんのテーマ~)" by Ingry Mongry (いんぐりもんぐり)', '2: "Chama-sama (茶魔さま)" by Tanaka Yoshitake'], 'ending': ['1: "Ichido dake I Love You: Shamadai-chan ni Sasageru Uta (一度だけI LOVE YOU~沙麻代ちゃんに捧げるうた~; Once I Love You: A song dedicated to Samaya-chan" by Ingurimonguri (いんぐりもんぐり', '2: "Yousha Naku Aishite (容赦なく愛して; Love Me Mercilessly)" by Risa Honda (本田 理沙)', '3: "Everybody: You Are the Only One" by BABY\'S', '4: "Hello! Hello! Hello!" by THE BELL\'S', '5: "Moon wa Kimochi wa Osenchi (むーんな気持ちはおセンチ)" by Mi-Ke', '6: "Go! Go! Hamachama (Count It Off)" by MC Hammer feat. The Home Boy Chair', ')']}
+{'mal_id': 5760, 'opening': ['"Dororo no Uta" by Toshiko Fujita'], 'ending': ['"Dororo no Uta" by Toshiko Fujita']}
+{'mal_id': 964, 'opening': ['"Hit wo Nerae! (ヒットをねらえ!)" by Mamiko Noto'], 'ending': ['"Todoketai Yume" by Ayano Ahane']}
+{'mal_id': 10187, 'opening': [], 'ending': ['"Punctuation!" by Hanazawa Kana']}
+{'mal_id': 6012, 'opening': ['"Kinpatsu no Jeanie (金髪のジェニー)" by ARO'], 'ending': []}
+{'mal_id': 3879, 'opening': ['"Fantaisie-Impromptu in C Sharp Minor (幻想即興曲 ハ短調)" by Frédéric Chopin'], 'ending': []}
+{'mal_id': 5276, 'opening': ['"Shiawase no Kakera (ｼｱﾜｾのｶｹﾗ)" by Marimomi'], 'ending': ['"Aiiro no Sora no Shita de (藍色の空の下で)" by Mikuni Shimokawa']}
+{'mal_id': 19681, 'opening': ['"Hustle Punch\'s Song (ハッスルパンチの歌)" by Nobuyo Oyama, Yoko Mizugaki, Nishirokugou Shounen Gasshougan'], 'ending': []}
+{'mal_id': 11595, 'opening': ['"Kite yo Perman (きてよパーマン)" by Katsue Miwa (三輪勝恵) & Columbia Yurikago-kai (ロムビアゆりかご会)'], 'ending': ['1: "Perman no Ekaki Uta (パーマンのえかきうた)" by Katsue Miwa (三輪勝恵)', '2: "Perman wa Soko ni Iru (パーマンはそこにいる)" by Yoshiaki Furuta (古田喜昭)', '3: "Perman Ondo (パーマン音頭)" by Keiko Kikuchi, Honshino Little Folk Village (菊池恵子, 本篠リトル・フォーク村)']}
+{'mal_id': 5834, 'opening': ['"Yuke Yuke Hyuuma (ゆけゆけ飛雄馬)" by Ensemble Bokka'], 'ending': []}
+{'mal_id': 11385, 'opening': ['"Stand Up" by Twill'], 'ending': []}
+{'mal_id': 10525, 'opening': ['"Kagayaku Shunkan (輝く瞬間)" by Masanosuke'], 'ending': []}
+{'mal_id': 19121, 'opening': [], 'ending': ['1: "Itsuka no Love Operation (未来のラブ・オペレーション)" by Chichibuyama Band (秩父山バンド)', '2: "DEAD OR ALIVE (FINE FINE)" by Chichibuyama Band']}
+{'mal_id': 28595, 'opening': ['"PAC THIS WORLD!!!" by Hyadain'], 'ending': []}
+{'mal_id': 12929, 'opening': ['1: "Pegasus Fantasy ~Omega version~ (ペガサス幻想 ver.Ω)" by Make-up feat. Nakagawa Shoko (eps 1-27)', '2: "Next Generation (新星Ω神話 (ネクストジェネレーション))" by √5 (eps 28-51)', '3: "Saint Evolution (未来聖闘士Ω（セイントエボリューション))" by Nagareda Project (eps 52-77)', '4: "Senkou Strings (閃光ストリングス)" by Cyntia (eps 78-97)'], 'ending': []}
+{'mal_id': 1941, 'opening': [], 'ending': ['"Scarecrow (スケアクロウ)" by the pillows']}
+{'mal_id': 8964, 'opening': ['"Minna no Yume" by Ruriko Kojima'], 'ending': []}
+{'mal_id': 2822, 'opening': ['1: "Girls Be..." by Girls Be', '2: "Voice (in summer)" by Takeshi Kusao'], 'ending': []}
+{'mal_id': 33010, 'opening': [], 'ending': ['"Spiky Seeds" by the pillows']}
+{'mal_id': 5374, 'opening': ['"Miracle! Mimika Number One (味楽る! ミミカ ナンバーワン)" by Mayuko Omimura'], 'ending': ['"Koi no chewing (恋のチューイング)" by Watarirouka Hashiritai 7 (AKB48 sub-unit)']}
+{'mal_id': 5474, 'opening': ['"ミラクルDAYS (Miracle Days)" by CEO'], 'ending': []}
+{'mal_id': 4444, 'opening': ['"Ima! Hajimaru Yuuki (今! 始まる勇気)" by Rey'], 'ending': []}
+{'mal_id': 37141, 'opening': ['"Mission! Ken Kou Dai Ichi (ミッション！健・康・第・イチ)" by Sekkekkyuu (Kana Hanazawa), Hakkekkyuu (Tomoaki Maeno), Killer T Saibou (Daisuke Ono), Macrophage (Kikuko Inoue)'], 'ending': ['"CheerS" by ClariS']}
+{'mal_id': 1300, 'opening': [], 'ending': ['"Yoake no Kaze Kiki Nagara" by Maaya Sakamoto']}
+{'mal_id': 9812, 'opening': [], 'ending': ["''Blueberry Passion'' by Pinky Pinky"]}
+{'mal_id': 13465, 'opening': ['"Wasurenai (わすれない)" by Ayako Fuji (藤あや子)'], 'ending': []}
+{'mal_id': 11841, 'opening': ['"Moonlight" by Anson Hu'], 'ending': []}
+{'mal_id': 3444, 'opening': ['"The Ultraman" by Isao Sasaki'], 'ending': ['"Ai no Yuusha tachi (愛の勇者たち, Braves of love)" by Sasaki Isao']}
+{'mal_id': 8287, 'opening': [], 'ending': ['1: "Mirisha Densetsu ~The Brave Legend~ (三璃紗伝説 〜The Brave Legend〜)\\" by Ko-saku (eps 1-26)', '2: "Justice Densetsu wo Kizame! (Justice 伝説を刻め!)" by Brave Battle Warriors (eps 27-51)']}
+{'mal_id': 33572, 'opening': ['"Mainichi ga Good Day (毎日がGoodDay)" by Project Frontier'], 'ending': ["''Sora Kanata (ソラカナタ)'' by Project Frontier"]}
+{'mal_id': 6980, 'opening': [], 'ending': ['"Lost Boy" by SEAMO']}
+{'mal_id': 5140, 'opening': ['"Come on! Karaoke" by Yoshie Hayasaka'], 'ending': []}
+{'mal_id': 4154, 'opening': ['"Yattodaman no Uta" by Tosshu'], 'ending': ['1: "Yattodetaman Boogie Woogie Lady (ヤットデタマン・ブギウギ・レディ)" by Hiromitsu Suzuki', '2: "Gatekeeper Ondo (グーチョキパー音頭)" by Bonny Jacks']}
+{'mal_id': 8624, 'opening': ['"Never Give Up! (ネバギバ!)" by Sonar Pocket'], 'ending': []}
+{'mal_id': 35842, 'opening': [], 'ending': ['"Star overhead" by the pillows']}
+{'mal_id': 11697, 'opening': ['"Higher Ground (ハイヤーグラウンド)" by S.R.S'], 'ending': []}
+{'mal_id': 6981, 'opening': [], 'ending': ['"Jan Night Jan (ジャン・ナイト・じゃん)" by Minami Haruo']}
+{'mal_id': 4597, 'opening': ['"Kouya no Shounen Isamu (荒野の少年イサム)" by Vocal Shop'], 'ending': []}
+{'mal_id': 36513, 'opening': ['"Sakurairo Cliche (桜色クリシェ)" by aki'], 'ending': ['1: "Clover" by Coffee Creamers', '2: "Clover" by Sui (Junichi Suwabe), Tokitaka (Yuuichi Nakamura), Gure (Daisuke Ono), Tsubaki (Daiki Yamashita) (eps 12)']}
+{'mal_id': 24135, 'opening': [], 'ending': ['"Fukagyaku Replace (不可逆リプレイス)" by MY FIRST STORY']}
+{'mal_id': 1835, 'opening': ['1: "Heart Wave" by Misato Fukuen'], 'ending': []}
+{'mal_id': 8890, 'opening': ['"Yurameki (ゆらめき)" by DIR EN GREY'], 'ending': []}
+{'mal_id': 3116, 'opening': ['"Be Top" by Taku Kitahara'], 'ending': ['"An Endless Challenge" by Taku Kitahara']}
+{'mal_id': 2406, 'opening': ['"Sazae-san (サザエさん)" by Yuko Uno (宇野ゆう子)'], 'ending': []}
+{'mal_id': 30386, 'opening': ['"Colorful Fantasy" by elfin\', Mii Takahashi, Rie Hanafusa, and Miyuu Tsuji'], 'ending': ['"Buriburi Cambria (ぶりぶりカンブリア)" by elfin\', Mii Takahashi, Rie Hanafusa, and Miyuu Tsuji']}
+{'mal_id': 1672, 'opening': ['1: "Kitto Ashita wa Hareru Kara" by Michiko Kawaii (eps 1-34)', '2: "GO GO! Bakugaiden" by Maki Rinko (eps 34-48)'], 'ending': ['1: "Sora no Kakera (そらのかけら)" by Maiko Yoshikawa (eps 1-13)', '2: "Kimi ga Ite Boku ga Ite Bakugaiden (君がいて僕がいて爆外伝)" by Maki Rinko (eps 14-36)', '3: "Tomodachi ga Takaramono (ともだちがたからもの)" by Maki Rinko (eps 37-48)']}
+{'mal_id': 1445, 'opening': ['"Mach GoGoGo (マッハゴー・ゴー・ゴー)" by Vocal Shop'], 'ending': []}
+{'mal_id': 32691, 'opening': ['"Flowering Heart" by An Ye-Seul'], 'ending': []}
+{'mal_id': 1442, 'opening': ['"Anata no Kiss wo Oshiemasho ~You Were Mine~" by Yuki Koyanagi [Japanese Version]', '"Worthy of Your Soul" by DJ Milky and b-nCHANt-d featuring Rachel Pollack [U.S.. Version]'], 'ending': []}
+{'mal_id': 21485, 'opening': ['"Dokkan Beat" by Asakawa Hiroko, Kageyama Hironobu'], 'ending': []}
+{'mal_id': 37662, 'opening': ['"BAKA-BONSOIR!" by B.P.O -Bakabon-no Papa Organization- (Arata Furuta, Miyu Irino, Noriko Hidak, Ai Nonaka, Toshiyuki Morikawa, Akira Ishida, Takahiro Sakurai)'], 'ending': ['1: "Kaze wa Fuiteiru (風は吹いている)" by Ketsumeishi (ケツメイシ)', '2: "Merry Christmas, Mr. Lawrence" by Ryuichi Sakamoto (eps 8)']}

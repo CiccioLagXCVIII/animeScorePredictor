@@ -1,0 +1,27 @@
+# Ambiente e Python
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+.env
+
+# Editor e Jupyter
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+
+# Modelli e Dati Pesanti
+*.csv
+
+# Documentazione Personale e Test
+fileAppunti/
+
+# Roba Inutile Latex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
